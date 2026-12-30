@@ -1,0 +1,32 @@
+{
+ "repo": "19000-instantatlas-at-esri-uk-limited-apis-for-agents-by-agentpopulation",
+ "title": "InstantAtlas at ESRI (UK) Limited (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 19158,
+ "unique_urls": 19158,
+ "services": 1,
+ "formats": {
+  "json": 19158
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 19158
+ },
+ "tested_range": {
+  "min": "2026-12-19",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows of one service, `InstantAtlas at ESRI (UK) Limited (ArcGIS Online)` (https://services1.arcgis.com/HumUw0sDQHwJuboT); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/InstantAtlas_at_ESRI_UK_Limited_ArcGIS_Online_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 19158
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
